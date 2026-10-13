@@ -55,6 +55,15 @@ struct PhysicsHubView: View {
                             colors: [.purple, .pink],
                             destination: EMInteractionView()
                         )
+                        
+                        // NEW BIOLOGY CARD
+                        HubCard(
+                            title: "Deep Matter Explorer",
+                            subtitle: "Scale from Cells down to Quarks",
+                            icon: "microscope",
+                            colors: [.mint, .indigo],
+                            destination: DeepMatterExplorerView()
+                        )
                     }
                 }
                 .padding(.horizontal, contentPadding)
@@ -70,7 +79,7 @@ struct PhysicsHubView: View {
     }
 }
 
-// MARK: - Reusable Hub Card Component (Compact Horizontal Layout)
+// MARK: - Reusable Hub Card Component
 private struct HubCard<Destination: View>: View {
     let title: String
     let subtitle: String
@@ -123,11 +132,5 @@ private struct HubCard<Destination: View>: View {
         }
         .buttonStyle(.plain)
         .contentShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
-    }
-}
-
-#Preview {
-    NavigationStack {
-        PhysicsHubView()
     }
 }

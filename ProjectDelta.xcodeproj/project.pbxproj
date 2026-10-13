@@ -80,6 +80,8 @@
 		52D998F32ADB353E007F90A6 /* FirestoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D998F22ADB353E007F90A6 /* FirestoreManager.swift */; };
 		52D998F52ADB359D007F90A6 /* Views+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D998F42ADB359D007F90A6 /* Views+Extensions.swift */; };
 		52DAF6922BED5EF2006EE19F /* TextStylingUtility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DAF6912BED5EF1006EE19F /* TextStylingUtility.swift */; };
+		52DE6899307AC7B700D47E0B /* InteractiveCellsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DE6898307AC7B700D47E0B /* InteractiveCellsView.swift */; };
+		52DE689B307AED3E00D47E0B /* DeepMatterExplorerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DE689A307AED3E00D47E0B /* DeepMatterExplorerView.swift */; };
 		52E371BB2B228AD0004CFDDA /* UserProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52E371BA2B228AD0004CFDDA /* UserProgress.swift */; };
 		52F903DE2BA521D70093E976 /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F903DD2BA521D70093E976 /* Lesson.swift */; };
 		52FA58232BBC993D0063091C /* TableOfContentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52FA58222BBC993D0063091C /* TableOfContentsView.swift */; };
@@ -157,6 +159,8 @@
 		52D998F22ADB353E007F90A6 /* FirestoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreManager.swift; sourceTree = "<group>"; };
 		52D998F42ADB359D007F90A6 /* Views+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views+Extensions.swift"; sourceTree = "<group>"; };
 		52DAF6912BED5EF1006EE19F /* TextStylingUtility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextStylingUtility.swift; sourceTree = "<group>"; };
+		52DE6898307AC7B700D47E0B /* InteractiveCellsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveCellsView.swift; sourceTree = "<group>"; };
+		52DE689A307AED3E00D47E0B /* DeepMatterExplorerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepMatterExplorerView.swift; sourceTree = "<group>"; };
 		52E371BA2B228AD0004CFDDA /* UserProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProgress.swift; sourceTree = "<group>"; };
 		52F903DD2BA521D70093E976 /* Lesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lesson.swift; sourceTree = "<group>"; };
 		52FA58222BBC993D0063091C /* TableOfContentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableOfContentsView.swift; sourceTree = "<group>"; };
@@ -276,6 +280,7 @@
 				52C72D672AFB014800BDC77E /* BarChartView.swift */,
 				527F987D2AEC85030031F9E6 /* CloseButtonView.swift */,
 				5297E4392AD6434A00220FC6 /* CustomButtonView.swift */,
+				52DE689A307AED3E00D47E0B /* DeepMatterExplorerView.swift */,
 				5254A5D02AF1C19300AAAA72 /* DisplayCards.swift */,
 				5222C5623058FA1700C02521 /* DownloadButtonView.swift */,
 				52D1A80E2BFFD07100B5C40B /* DynamicGraphView.swift */,
@@ -283,6 +288,7 @@
 				5266742230756A20001C3E74 /* EMInteractionView.swift */,
 				5266741C30736291001C3E74 /* FundamentalForcesView.swift */,
 				5258BD552AE3264400F21A50 /* InputView.swift */,
+				52DE6898307AC7B700D47E0B /* InteractiveCellsView.swift */,
 				5258B5A52FB8337600F1600A /* LessonContentPage.swift */,
 				5254A5CC2AF19F4200AAAA72 /* MainTabView.swift */,
 				5222C55E304EA07F00C02521 /* MathScratchpadView.swift */,
@@ -465,6 +471,7 @@
 				5229BB0A2AD0CC8A0094395D /* ContentView.swift in Sources */,
 				5254A5D72AF1D43100AAAA72 /* LeaderboardView.swift in Sources */,
 				520B96862BA538BD00332AF3 /* AdminViewModel.swift in Sources */,
+				52DE6899307AC7B700D47E0B /* InteractiveCellsView.swift in Sources */,
 				521887B92FB4FB7F00D97803 /* QuizSnapshot.swift in Sources */,
 				5254A5CD2AF19F4200AAAA72 /* MainTabView.swift in Sources */,
 				52E371BB2B228AD0004CFDDA /* UserProgress.swift in Sources */,
@@ -518,6 +525,7 @@
 				52F903DE2BA521D70093E976 /* Lesson.swift in Sources */,
 				5251682B302AE4040070EE8C /* ElectromagneticWaveAnalyzerView.swift in Sources */,
 				52C8ACFE2FDCFBF60015BABE /* Color+Platform.swift in Sources */,
+				52DE689B307AED3E00D47E0B /* DeepMatterExplorerView.swift in Sources */,
 				520B96842BA5375600332AF3 /* AdminView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
