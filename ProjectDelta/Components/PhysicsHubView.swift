@@ -56,6 +56,14 @@ struct PhysicsHubView: View {
                             destination: EMInteractionView()
                         )
                         
+                        HubCard(
+                            title: "Fundamental Particles",
+                            subtitle: "Interactive Standard Model of Physics",
+                            icon: "sparkles.rectangle.stack.fill",
+                            colors: [.indigo, .purple],
+                            destination: FundamentalParticlesView()
+                        )
+                        
                         // NEW BIOLOGY CARD
                         HubCard(
                             title: "Deep Matter Explorer",

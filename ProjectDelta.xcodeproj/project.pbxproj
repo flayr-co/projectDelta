@@ -22,6 +22,7 @@
 		5222C55F304EA08D00C02521 /* MathScratchpadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5222C55E304EA07F00C02521 /* MathScratchpadView.swift */; };
 		5222C5613058F9EA00C02521 /* OfflineStorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5222C5603058F9EA00C02521 /* OfflineStorageManager.swift */; };
 		5222C5633058FA1700C02521 /* DownloadButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5222C5623058FA1700C02521 /* DownloadButtonView.swift */; };
+		522561B130B8EAF9004A9D48 /* FundamentalParticlesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 522561B030B8EAF9004A9D48 /* FundamentalParticlesView.swift */; };
 		5229BB082AD0CC8A0094395D /* ProjectDeltaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5229BB072AD0CC8A0094395D /* ProjectDeltaApp.swift */; };
 		5229BB0A2AD0CC8A0094395D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5229BB092AD0CC8A0094395D /* ContentView.swift */; };
 		5229BB0C2AD0CC8B0094395D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5229BB0B2AD0CC8B0094395D /* Assets.xcassets */; };
@@ -103,6 +104,7 @@
 		5222C55E304EA07F00C02521 /* MathScratchpadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathScratchpadView.swift; sourceTree = "<group>"; };
 		5222C5603058F9EA00C02521 /* OfflineStorageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineStorageManager.swift; sourceTree = "<group>"; };
 		5222C5623058FA1700C02521 /* DownloadButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadButtonView.swift; sourceTree = "<group>"; };
+		522561B030B8EAF9004A9D48 /* FundamentalParticlesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FundamentalParticlesView.swift; sourceTree = "<group>"; };
 		5229BB042AD0CC8A0094395D /* ProjectDelta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProjectDelta.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5229BB072AD0CC8A0094395D /* ProjectDeltaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDeltaApp.swift; sourceTree = "<group>"; };
 		5229BB092AD0CC8A0094395D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -276,6 +278,7 @@
 		5297E4342AD63C1E00220FC6 /* Components */ = {
 			isa = PBXGroup;
 			children = (
+				522561B030B8EAF9004A9D48 /* FundamentalParticlesView.swift */,
 				5213E86E2B9FD3DA007B9314 /* AnimatedActionButton.swift */,
 				52C72D672AFB014800BDC77E /* BarChartView.swift */,
 				527F987D2AEC85030031F9E6 /* CloseButtonView.swift */,
@@ -474,6 +477,7 @@
 				52DE6899307AC7B700D47E0B /* InteractiveCellsView.swift in Sources */,
 				521887B92FB4FB7F00D97803 /* QuizSnapshot.swift in Sources */,
 				5254A5CD2AF19F4200AAAA72 /* MainTabView.swift in Sources */,
+				522561B130B8EAF9004A9D48 /* FundamentalParticlesView.swift in Sources */,
 				52E371BB2B228AD0004CFDDA /* UserProgress.swift in Sources */,
 				527F98862AEF3EA90031F9E6 /* DarkModeBackground.swift in Sources */,
 				5258BD582AE32F0100F21A50 /* RegistrationView.swift in Sources */,
